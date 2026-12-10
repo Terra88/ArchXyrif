@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="ArchXyrif is a guided, semi-automated installer for Arch Linux.">
+  <title>ArchXyrif — Guided Arch Linux installation</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d12'/%3E%3Cpath d='M32 9 14 51h8l3.4-8h13.2l3.4 8h8L32 9Zm0 20 4.2 9H27.8L32 29Z' fill='%237ed7ff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="ArchXyrif home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 5 29h5l2-5h8l2 5h5L16 2Zm0 11 2.4 6h-4.8L16 13Z"/>
+        </svg>
+        <span>ArchXyrif</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/Terra88/ArchXyrif/wiki" target="_blank" rel="noreferrer">Docs</a>
+      </div>
+      <a class="nav-button" href="https://github.com/Terra88/ArchXyrif" target="_blank" rel="noreferrer">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.67 0 8.2c0 3.62 2.29 6.69 5.47 7.77.4.08.55-.18.55-.39 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.5-2.69-.96-.09-.23-.48-.96-.82-1.15-.28-.15-.68-.53-.01-.54.63-.01 1.08.59 1.23.83.72 1.24 1.87.89 2.33.68.07-.53.28-.89.51-1.09-1.78-.21-3.64-.91-3.64-4.04 0-.89.31-1.62.82-2.2-.08-.21-.36-1.04.08-2.16 0 0 .67-.22 2.2.84A7.4 7.4 0 0 1 8 3.95c.68 0 1.36.09 2 .27 1.53-1.07 2.2-.84 2.2-.84.44 1.12.16 1.95.08 2.16.51.58.82 1.31.82 2.2 0 3.14-1.87 3.83-3.65 4.04.29.25.54.75.54 1.51 0 1.09-.01 1.97-.01 2.24 0 .21.15.47.55.39A8.27 8.27 0 0 0 16 8.2C16 3.67 12.42 0 8 0Z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> Version 1.5.3 available</div>
+          <h1>Arch Linux,<br><span>made approachable.</span></h1>
+          <p class="lede">A semi-automated installer that keeps you in control from partitioning to desktop setup.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#install">
+              Get started
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <a class="button button-secondary" href="https://github.com/Terra88/ArchXyrif/releases/latest" target="_blank" rel="noreferrer">View latest release</a>
+          </div>
+          <div class="trust-row">
+            <div><strong>BIOS</strong><span>Legacy support</span></div>
+            <div><strong>UEFI</strong><span>Modern boot</span></div>
+            <div><strong>LUKS</strong><span>Full encryption</span></div>
+          </div>
+        </div>
+
+        <div class="terminal-shell" aria-label="ArchXyrif installer preview">
+          <div class="terminal-bar">
+            <div class="terminal-dots"><i></i><i></i><i></i></div>
+            <span>archxyrif-installer.sh</span>
+            <div class="terminal-copy">archiso</div>
+          </div>
+          <div class="terminal-body">
+            <div class="terminal-ascii">╔══════════════════════════════════════════╗
+║        A R C H X Y R I F                 ║
+║  Guided Arch Linux Installation          ║
+╚══════════════════════════════════════════╝</div>
+            <div class="terminal-line"><span class="prompt">[1]</span> Partition and format disks</div>
+            <div class="terminal-line"><span class="prompt">[2]</span> Set base system and bootloader</div>
+            <div class="terminal-line"><span class="prompt">[3]</span> Choose a desktop environment</div>
+            <div class="terminal-line"><span class="prompt">[4]</span> Install drivers and packages</div>
+            <div class="terminal-line"><span class="prompt">[5]</span> Create users and finalize</div>
+            <div class="terminal-choice"><span class="prompt">›</span> Select an option <span class="cursor"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="section-heading">
+        <p>Built for control</p>
+        <h2>Every step, clearly guided.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M7 3v6M17 9v6M9 15v6"/></svg></div>
+          <h3>Flexible partitioning</h3>
+          <p>Use quick setup or create a custom layout across one or multiple disks.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 2.9 8.8 7 10 4.1-1.2 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Encryption paths</h3>
+          <p>Configure LUKS and logical volumes with guided prompts and clear feedback.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+          <h3>Your desktop, your way</h3>
+          <p>Choose from KDE, GNOME, XFCE, Hyprland, Sway, Niri and more.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="install" id="install">
+      <div class="install-copy">
+        <p class="section-label">Getting started</p>
+        <h2>Ready in a few commands.</h2>
+        <p>Boot from the Arch ISO, connect to the internet, then launch the installer.</p>
+      </div>
+      <div class="code-card">
+        <div class="code-head">
+          <span>Terminal</span>
+          <button type="button" class="copy-button" data-copy="pacman -Sy git && git clone https://github.com/Terra88/ArchXyrif.git && cd ArchXyrif && chmod +x ./archxyrif-installer.sh && ./archxyrif-installer.sh">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8" height="8" rx="1"/><path d="M11 5V3H3v8h2"/></svg>
+            <span>Copy</span>
+          </button>
+        </div>
+        <div class="code-lines">
+          <code><span>pacman -Sy git</span></code>
+          <code><span>git clone https://github.com/Terra88/ArchXyrif.git</span></code>
+          <code><span>cd ArchXyrif</span></code>
+          <code><span>chmod +x ./archxyrif-installer.sh</span></code>
+          <code><span>./archxyrif-installer.sh</span></code>
+        </div>
+      </div>
+    </section>
+
+    <section class="warning">
+      <div class="warning-icon">!</div>
+      <div>
+        <h2>Disk operations are destructive</h2>
+        <p>ArchXyrif can partition, format, unmount and erase disk layouts. Back up important data and review every prompt carefully.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 5 29h5l2-5h8l2 5h5L16 2Zm0 11 2.4 6h-4.8L16 13Z"/></svg>
+      <span>ArchXyrif</span>
+    </a>
+    <p>GNU GPL v3 · Built for the Arch Linux community</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
