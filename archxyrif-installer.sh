@@ -966,11 +966,11 @@ gpu_driver(){
      GPU_PKGS=()
      
      case "$GPU_CHOICE" in
-         1) GPU_PKGS=(mesa vulkan-intel lib32-mesa lib32-vulkan-intel) ;;
+         1) GPU_PKGS=(mesa vulkan-intel vulkan-tools lib32-mesa lib32-vulkan-intel) ;;
          2) GPU_PKGS=(nvidia-open nvidia-utils lib32-nvidia-utils nvidia-prime) ;;
-         3) GPU_PKGS=(mesa vulkan-radeon lib32-mesa lib32-vulkan-radeon xf86-video-amdgpu) ;;
+         3) GPU_PKGS=(mesa vulkan-radeon vulkan-tools lib32-mesa lib32-vulkan-radeon xf86-video-amdgpu) ;;
          4)
-             GPU_PKGS=(mesa vulkan-intel lib32-mesa lib32-vulkan-intel nvidia-open nvidia-utils lib32-nvidia-utils nvidia-prime)
+             GPU_PKGS=(mesa vulkan-intel lib32-mesa lib32-vulkan-intel nvidia-open nvidia-utils lib32-nvidia-utils nvidia-prime vulkan-tools)
              echo "→ AMD skipped to prevent hybrid driver conflicts."
              ;;
          5|*) echo "Skipping GPU driver installation."; GPU_PKGS=() ;;
