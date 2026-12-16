@@ -451,6 +451,8 @@ PKGS=(
   grub
   linux
   linux-headers
+  linux-zen
+  linux-zen-headers
   linux-firmware
   linux-firmware-whence
   vim
